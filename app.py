@@ -6,7 +6,7 @@ projects = [
     {
         "name": "Fly Tipping API",
         "slug": "fly-tipping-api",
-        "description": "A REST API nuilt for UK fly tipping data.",
+        "description": "A REST API built for UK fly tipping data.",
         "technologies": ["Laravel", "PHP", "SQLite", "REST API"],
         "image": "1.png",
         "github": "https://github.com/meriemgfl/fly-tipping-api",
