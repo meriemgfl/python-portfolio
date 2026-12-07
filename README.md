@@ -1,24 +1,43 @@
+
 # Python Developer Portfolio
 
-A personal developer portfolio built with Python and Flask to showcase my projects, technical skills, and development journey.
+A personal developer portfolio built with Python and Flask to showcase my projects, technical skills and development journey.
+
+The project demonstrates practical experience in backend development, frontend integration, automated testing, containerisation and CI/CD.
 
 ## 🚀 Features
 
 - Responsive portfolio website
-- Dynamic project listings using Flask and Jinja
+- Dynamic project listings using Flask and Jinja2
 - Individual project detail pages
-- Contact form with server-side validation
+- Contact form with server-side input validation
 - Custom 404 error page
-- Responsive mobile layout
-- Git and GitHub integration
+- Responsive mobile-friendly layout
+- Static asset management using Flask
+- Git and GitHub version control
 
 ## 🛠️ Technologies
 
+### Backend
 - Python
 - Flask
 - Jinja2
-- HTML
-- CSS
+
+### Frontend
+- HTML5
+- CSS3
+
+### Testing and Code Quality
+- pytest
+- Flake8
+
+### DevOps and Deployment
+- Docker
+- GitHub Actions
+- GitHub Container Registry (GHCR)
+- Render
+
+### Version Control
 - Git
 - GitHub
 
@@ -26,6 +45,10 @@ A personal developer portfolio built with Python and Flask to showcase my projec
 
 ```text
 python-portfolio/
+├── .github/
+│   └── workflows/
+│       ├── python-app.yml
+│       └── docker-publish.yml
 ├── static/
 │   ├── images/
 │   └── style.css
@@ -35,80 +58,157 @@ python-portfolio/
 │   ├── project.html
 │   ├── contact_result.html
 │   └── 404.html
+├── .dockerignore
 ├── .gitignore
 ├── app.py
+├── test_main.py
+├── Dockerfile
+├── requirements.txt
 └── README.md
 ```
 
 ## 💻 Running Locally
 
-Clone the repository:
+### Prerequisites
+
+- Python 3.12 or later
+- Git
+
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/meriemgfl/python-portfolio.git
 ```
 
-Navigate into the project:
+### 2. Navigate into the project
 
 ```bash
 cd python-portfolio
 ```
 
-Create a virtual environment:
+### 3. Create a virtual environment
 
 ```bash
 python -m venv .venv
 ```
 
-Activate the virtual environment on Windows:
+### 4. Activate the virtual environment
 
-```bash
+**Windows Command Prompt:**
+
+```cmd
 .venv\Scripts\activate
 ```
 
-Install the dependencies:
+**Windows PowerShell:**
 
-```bash
-pip install flask
+```powershell
+.\.venv\Scripts\Activate.ps1
 ```
 
-Run the application:
+### 5. Install dependencies
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+### 6. Run the application
 
 ```bash
 python app.py
 ```
 
-Then open:
+Open the following address in your browser:
 
-```text
 http://127.0.0.1:5000
+
+## 🧪 Testing
+
+The project uses pytest to run automated application tests.
+
+Run the test suite with:
+
+```bash
+python -m pytest -v
 ```
 
-## 📌 Planned Improvements
+Flake8 is used for Python code linting:
 
-- Add real GitHub repository links for projects
-- Build the Job Application Tracker API
-- Add automated tests
-- Improve accessibility
-- Add deployment
-- Add a live portfolio URL
-- Add additional Python projects
-- Expand the portfolio to demonstrate full-stack development
+```bash
+python -m flake8 .
+```
+
+## 🐳 Docker
+
+The application can be containerised using Docker.
+
+### Build the Docker image
+
+```bash
+docker build -t python-portfolio .
+```
+
+### Run the container
+
+```bash
+docker run -p 8000:8000 python-portfolio
+```
+
+The application will then be available at:
+
+http://localhost:8000
+
+The Docker configuration uses a Python base image, installs application dependencies and runs the Flask application using Gunicorn.
+
+## ⚙️ CI/CD Pipeline
+
+GitHub Actions is used to automate integration checks, Docker image building and deployment.
+
+The pipeline consists of three main stages:
+
+1. **Integration**
+   - Installs Python dependencies.
+   - Runs Flake8 code quality checks.
+   - Executes automated tests using pytest.
+
+2. **Build**
+   - Builds the application Docker image.
+   - Publishes the image to GitHub Container Registry (GHCR).
+   - Signs the published image using Cosign.
+
+3. **Deploy**
+   - Triggers deployment to Render after the integration and build jobs succeed.
+   - Uses GitHub Actions and the Render deployment API.
+
+Deployment is configured to run on pushes to the main branch.
+
+## ☁️ Deployment
+
+The portfolio is hosted on Render and connected to a custom domain.
+
+The deployment process is integrated with GitHub Actions to automate application deployment following successful CI checks.
 
 ## 📚 What I'm Learning
 
-This project is helping me develop practical experience with:
+This project has helped me develop practical experience with:
 
-- Flask
-- HTTP and REST APIs
-- Routing
-- Jinja templates
-- Form handling
-- Server-side validation
-- Git and GitHub
-- Responsive web development
-- Deployment
+- Python and Flask application development
+- HTTP request handling and routing
+- Jinja2 templating
+- Form processing and server-side validation
+- Automated testing with pytest
+- Code quality checks with Flake8
+- Docker and containerisation
+- CI/CD workflow automation
+- Git and GitHub version control
+
+## 🔮 Future Improvements
+
+- Configure email delivery for the contact form.
+- Improve accessibility and semantic HTML.
+- Expand the portfolio with additional full-stack projects.
+- Add post-deployment smoke tests to the CI/CD pipeline.
 
 ## 📄 License
 
-This project is currently for portfolio and educational purposes.
+No open-source licence has currently been specified for this project.
