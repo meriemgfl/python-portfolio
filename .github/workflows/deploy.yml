@@ -1,0 +1,21 @@
+deploy:
+  needs: [integration, build]
+  runs-on: ubuntu-latest
+
+  if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+
+  permissions:
+    contents: read
+    deployments: write
+
+  steps:
+    - name: Deploy to Render
+      uses: JorgeLNJunior/render-deploy@v1.5.0
+      with:
+        service_id: ${{ secrets.RENDER_SERVICE_ID }}
+        api_key: ${{ secrets.RENDER_API_KEY }}
+        clear_cache: false
+        wait_deploy: true
+        github_deployment: true
+        deployment_environment: production
+        github_token: ${{ secrets.GITHUB_TOKEN }}
