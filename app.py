@@ -4,53 +4,53 @@ app = Flask(__name__)
 
 projects = [
     {
-        "name": "Job Application Tracker API",
-        "slug": "job-application-tracker-api",
-        "description": "A REST API for creating, updating, and tracking job applications.",
-        "technologies": ["Python", "Flask", "SQLite", "REST API"],
+        "name": "Fly Tipping API",
+        "slug": "fly-tipping-api",
+        "description": "A REST API nuilt for UK fly tipping data.",
+        "technologies": ["Laravel", "PHP", "SQLite", "REST API"],
         "image": "1.png",
-        "github": "https://github.com/YOUR-USERNAME/job-application-tracker-api",
+        "github": "https://github.com/meriemgfl/fly-tipping-api",
         "demo": "#",
-        "problem": "Job applications can become difficult to organise when applications, interview stages, contacts, and follow-up dates are tracked manually.",
-        "solution": "I built an API that allows users to create, update, retrieve, and delete job application records through HTTP requests.",
-        "learning": "This project helped me understand HTTP methods, REST API design, routing, validation, database operations, and error handling."
+        "problem": "Fly tipping is a serious issue amoung other enviromental offences, I want to build a solution that makes use of the data available.",
+        "solution": "I built an API that allows users with various access levels to sort and filter through the data.",
+        "learning": "I built this API as part of a Laravel based fullstack solution. Through this project I solidified my understanding of HTTP methods, REST API design, routing, validation, database operations, and error handling."
     },
     {
-        "name": "Data Analysis Project",
-        "slug": "data-analysis-project",
-        "description": "A Python project for analysing and visualising real-world data.",
-        "technologies": ["Python", "Pandas", "Matplotlib"],
+        "name": "Personal Portfolio Project",
+        "slug": "python-portfolio",
+        "description": "A complete CI/CD pipline with containerisation for my portfolio website.",
+        "technologies": ["Python", "Flask", "Docker", "CI/CD", "GitHub Actions"],
         "image": "2.png",
-        "github": "#",
+        "github": "https://github.com/meriemgfl/python-portfolio",
         "demo": "#",
-        "problem": "Raw datasets can contain patterns that are difficult to understand without cleaning and visualisation.",
-        "solution": "I cleaned and analysed a dataset and created visualisations to communicate the results.",
-        "learning": "This project helped me practise data cleaning, analysis, visualisation, and communicating technical findings."
+        "problem": "I didn't have a portfolio website and I needed somewhere to showcase my finished projects.",
+        "solution": "I figured I could put something together quickly and deploy it on Render.",
+        "learning": "Built it initially to explore Python for web development using ChatGPT, then used it to apply my learning of DevOps concepts like containerisation and CI/CD"
     },
     {
-        "name": "Automation Project",
-        "slug": "automation-project",
-        "description": "A Python tool that automates a repetitive task.",
-        "technologies": ["Python", "Automation", "CLI"],
+        "name": "Skin Notes",
+        "slug": "skincare-routine-personaliser",
+        "description": "A React app that helps you organise your skincare products and create selfcare routines.",
+        "technologies": ["React", "Vite", "Agentic AI/Codex"],
         "image": "3.png",
-        "github": "#",
+        "github": "https://github.com/meriemgfl/skincare-routine-personaliser",
         "demo": "#",
-        "problem": "A repetitive manual task was taking unnecessary time.",
-        "solution": "I created a Python utility to automate the workflow.",
-        "learning": "This project helped me practise Python scripting, file handling, and designing reusable utilities."
+        "problem": "You forget you had this many products until you deep cleaned, now most of your skincare products are beyond their expiry dates.",
+        "solution": "I used Agentic AI to build a React based app that builds routines through user interactions and offers tracking and progress.",
+        "learning": "This project was a Hackathon submission that helped me explore Agentic AI and Codex specifically by creating a proof of concept."
     },
-    {
-        "name": "Weather API",
-        "slug": "weather-api",
-        "description": "An API that retrieves and processes weather information.",
-        "technologies": ["Python", "Flask", "REST API"],
-        "image": "4.png",
-        "github": "#",
-        "demo": "#",
-        "problem": "Applications often need a simple way to retrieve structured weather information.",
-        "solution": "I created an API that retrieves and exposes weather data in a structured format.",
-        "learning": "This project helped me understand API requests, JSON responses, HTTP status codes, and error handling."
-    },
+    # {
+    #     "name": "Weather API",
+    #     "slug": "weather-api",
+    #     "description": "An API that retrieves and processes weather information.",
+    #     "technologies": ["Python", "Flask", "REST API"],
+    #     "image": "4.png",
+    #     "github": "#",
+    #     "demo": "#",
+    #     "problem": "Applications often need a simple way to retrieve structured weather information.",
+    #     "solution": "I created an API that retrieves and exposes weather data in a structured format.",
+    #     "learning": "This project helped me understand API requests, JSON responses, HTTP status codes, and error handling."
+    # },
 ]
 
 
